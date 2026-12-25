@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#FFF4D6"/><rect y="320" width="600" height="80" fill="#BFE3A5"/><circle cx="500" cy="70" r="36" fill="#FFD166"/>
+<g><circle cx="150" cy="240" r="38" fill="#F4A261"/><path d="M110 330c0-50 25-72 40-72s40 22 40 72z" fill="#3A86FF"/><circle cx="138" cy="236" r="5" fill="#222"/><circle cx="162" cy="236" r="5" fill="#222"/><path d="M138 256q12 10 24 0" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g><circle cx="450" cy="240" r="38" fill="#E9C46A"/><path d="M410 330c0-50 25-72 40-72s40 22 40 72z" fill="#EF476F"/><circle cx="438" cy="236" r="5" fill="#222"/><circle cx="462" cy="236" r="5" fill="#222"/><path d="M438 256q12 10 24 0" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M190 120h150a24 24 0 0 1 24 24v44a24 24 0 0 1-24 24h-110l-28 26 4-26h-16a24 24 0 0 1-24-24v-44a24 24 0 0 1 24-24z" fill="#fff" stroke="#3A86FF" stroke-width="5"/>
+<circle cx="225" cy="166" r="8" fill="#3A86FF"/><circle cx="265" cy="166" r="8" fill="#3A86FF"/><circle cx="305" cy="166" r="8" fill="#3A86FF"/>
+<path d="M300 250h110a24 24 0 0 1 24 24v0a24 24 0 0 1-24 24h-12l4 26-28-26h-74a24 24 0 0 1-24-24v0a24 24 0 0 1 24-24z" fill="#fff" stroke="#EF476F" stroke-width="5" transform="translate(0 -60)"/>
+<text x="300" y="40" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#3A86FF" text-anchor="middle">loqu = speak</text></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#FFF3E0"/><rect y="330" width="600" height="70" fill="#F2D7A6"/>
+<g><circle cx="130" cy="210" r="34" fill="#F4A261"/><path d="M92 330c0-52 20-76 38-76s38 24 38 76z" fill="#3A86FF"/></g>
+<g><circle cx="470" cy="210" r="34" fill="#C68642"/><path d="M432 330c0-52 20-76 38-76s38 24 38 76z" fill="#80D26B"/></g>
+<path d="M165 285h60M375 285h-60" stroke="#F4A261" stroke-width="14" stroke-linecap="round"/><path d="M165 285h60M375 285h-60" stroke="#C68642" stroke-width="14" stroke-linecap="round" opacity="0"/>
+<rect x="255" y="190" width="90" height="80" rx="12" fill="#FFD166"/><path d="M275 190v-24a25 25 0 0 1 50 0v24" stroke="#9AA3AB" stroke-width="12" fill="none"/><path d="M300 215c-18-14-22 6-8 14l8 9 8-9c14-8 10-28-8-14z" fill="#EF476F"/>
+<text x="300" y="60" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#B5651D" text-anchor="middle">fid = trust</text></svg>

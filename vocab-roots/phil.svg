@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#FFE8EE"/>
+<path d="M300 330C150 230 150 110 235 100c40-4 55 22 65 40 10-18 25-44 65-40 85 10 85 130-65 230z" fill="#EF476F"/>
+<g transform="translate(95 255)"><rect width="100" height="70" rx="6" fill="#3A86FF"/><rect x="8" y="8" width="84" height="54" fill="#fff"/><path d="M50 8v54" stroke="#3A86FF" stroke-width="4"/><path d="M16 22h26M16 34h26M58 22h26M58 34h26" stroke="#9AA" stroke-width="4"/></g>
+<g transform="translate(405 255)"><path d="M10 50a40 40 0 0 1 80 0" stroke="#222" stroke-width="10" fill="none"/><rect x="0" y="46" width="22" height="38" rx="8" fill="#FFD166"/><rect x="78" y="46" width="22" height="38" rx="8" fill="#FFD166"/></g>
+<g fill="#9B5DE5"><circle cx="150" cy="120" r="12"/><path d="M160 120V70l30 8" stroke="#9B5DE5" stroke-width="6" fill="none"/></g>
+<g fill="#F4A261"><path d="M430 100h60l8 -14h24l8 14h20v50h-120z" transform="translate(-10 0)"/><circle cx="500" cy="125" r="14" fill="#fff"/></g>
+<text x="300" y="45" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#C9184A" text-anchor="middle">phil = love</text></svg>

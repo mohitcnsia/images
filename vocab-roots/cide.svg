@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#F1FBE8"/><rect y="320" width="600" height="80" fill="#A7D58A"/>
+<rect x="60" y="150" width="480" height="60" rx="6" fill="#FFD166"/><path d="M60 180h200" stroke="#fff" stroke-width="3"/>
+<path d="M300 150v60" stroke="#EF476F" stroke-width="4" stroke-dasharray="8 8"/>
+<g transform="translate(310 80) rotate(25)"><path d="M0 40L120 110" stroke="#9AA3AB" stroke-width="12" stroke-linecap="round"/><path d="M0 120L120 50" stroke="#9AA3AB" stroke-width="12" stroke-linecap="round"/><circle cx="-10" cy="26" r="24" fill="none" stroke="#EF476F" stroke-width="12"/><circle cx="-10" cy="134" r="24" fill="none" stroke="#EF476F" stroke-width="12"/></g>
+<g transform="translate(110 250)"><path d="M0 70c-30-40 0-70 40-70 0 40-10 60-40 70z" fill="#4CAF50"/><path d="M0 70l40-70" stroke="#2E7D32" stroke-width="4"/><ellipse cx="90" cy="58" rx="22" ry="16" fill="#EF476F"/><circle cx="104" cy="52" r="8" fill="#222"/><circle cx="84" cy="46" r="4" fill="#222"/><circle cx="96" cy="62" r="4" fill="#222"/></g>
+<text x="300" y="60" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#2E7D32" text-anchor="middle">cis = cut</text></svg>

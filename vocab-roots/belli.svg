@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#EAF2FF"/><rect y="330" width="600" height="70" fill="#C9D6EA"/>
+<path d="M90 120h140v110q0 55-70 85-70-30-70-85z" fill="#3A86FF"/><path d="M110 150h100M160 140v150" stroke="#fff" stroke-width="10"/>
+<path d="M370 120h140v110q0 55-70 85-70-30-70-85z" fill="#EF476F"/><circle cx="440" cy="205" r="34" fill="#FFD166"/>
+<g transform="translate(300 170)"><ellipse cx="0" cy="0" rx="30" ry="18" fill="#fff" stroke="#9AA" stroke-width="3"/><path d="M-26-8l-34-22 8 30z" fill="#fff" stroke="#9AA" stroke-width="3"/><path d="M-6-14q10-30 40-30-6 24-26 38z" fill="#fff" stroke="#9AA" stroke-width="3"/><circle cx="20" cy="-4" r="3" fill="#222"/><path d="M30 0l14 4-14 4z" fill="#F4A261"/></g>
+<path d="M280 210q20 25 40 0" stroke="#4CAF50" stroke-width="6" fill="none"/>
+<text x="300" y="60" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#1D4E89" text-anchor="middle">belli = war</text></svg>

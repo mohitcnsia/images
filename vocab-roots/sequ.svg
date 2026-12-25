@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#E6F4FF"/><path d="M0 230q150-30 300 0t300 0v170H0z" fill="#7EC8E3"/>
+<defs><g id="d"><ellipse cx="0" cy="0" rx="52" ry="34" fill="#FFD166"/><circle cx="42" cy="-36" r="26" fill="#FFD166"/><path d="M64-36l26 6-26 8z" fill="#F4A261"/><circle cx="50" cy="-43" r="4" fill="#222"/></g></defs>
+<use href="#d" transform="translate(470 290)"/>
+<use href="#d" transform="translate(320 300) scale(.6)"/>
+<use href="#d" transform="translate(220 306) scale(.6)"/>
+<use href="#d" transform="translate(120 312) scale(.6)"/>
+<text x="300" y="60" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#1D4E89" text-anchor="middle">sequ = follow</text></svg>
